@@ -96,7 +96,7 @@ impl Mul<f64> for Point {
     fn mul(self, _rhs: f64) -> Point {
         Point {
             x: self.x * _rhs,
-            y: self.x * _rhs,
+            y: self.y * _rhs,
         }
     }
 }
